@@ -1,0 +1,6 @@
+*.cs text eol=lf
+*.xaml text eol=lf
+*.ps1 text eol=crlf
+*.c text eol=lf
+*.h text eol=lf
+*.bin binary

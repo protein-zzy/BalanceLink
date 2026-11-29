@@ -1,0 +1,14 @@
+carlink.local.json
+carlink.local.json.tmp
+appearance.local.json
+theme-library/
+gateway.local.json
+*.log
+*.pdb
+*.map
+*.elf
+release/
+build/
+build-gcc/
+.vs/
+__pycache__/
